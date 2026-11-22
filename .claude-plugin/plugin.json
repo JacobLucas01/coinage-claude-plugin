@@ -1,0 +1,15 @@
+{
+  "name": "coinage",
+  "version": "0.1.1",
+  "description": "Buy and sell used items for cash with people near you in Phoenix and Gilbert.",
+  "author": {
+    "name": "Coinage Marketplace LLC",
+    "email": "support@coinagemarketplace.com",
+    "url": "https://coinagemarketplace.com"
+  },
+  "homepage": "https://coinagemarketplace.com",
+  "repository": "https://github.com/JacobLucas01/coinage-claude-plugin",
+  "privacyPolicyUrl": "https://www.coinagemarketplace.com/privacy-policy",
+  "license": "MIT",
+  "keywords": ["marketplace", "used", "local", "buy", "sell", "phoenix"]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "coinage",
+  "description": "Coinage: buy and sell used goods for cash, near you.",
+  "owner": {
+    "name": "Coinage Marketplace LLC",
+    "email": "support@coinagemarketplace.com"
+  },
+  "plugins": [
+    {
+      "name": "coinage",
+      "source": "./",
+      "description": "Buy and sell used items for cash with people near you in Phoenix and Gilbert.",
+      "category": "shopping"
+    }
+  ]
+}
