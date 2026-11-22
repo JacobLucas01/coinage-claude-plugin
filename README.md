@@ -12,6 +12,14 @@ In Claude Code:
 /plugin install coinage --marketplace JacobLucas01/coinage-claude-plugin
 ```
 
+In Gemini CLI:
+
+```
+gemini extensions install https://github.com/JacobLucas01/coinage-claude-plugin
+```
+
+Gemini CLI reads `gemini-extension.json` and `GEMINI.md`. The first time it calls a Coinage tool that needs an account, it opens a browser to sign in. You can also run `/mcp auth coinage`.
+
 ## What's included
 
 - **Coinage MCP server** (`https://coinage-api-f67dc77fa124.herokuapp.com/mcp`): search, listings, offers, messages, meetups, and ratings.

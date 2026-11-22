@@ -1,0 +1,14 @@
+{
+  "name": "coinage",
+  "version": "0.1.1",
+  "description": "Buy and sell used items for cash with people near you in Phoenix and Gilbert.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "coinage": {
+      "httpUrl": "https://coinage-api-f67dc77fa124.herokuapp.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}
