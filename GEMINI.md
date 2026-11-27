@@ -21,8 +21,10 @@ Rules that always apply:
 
 ## Sell an item
 
-1. **Draft from the photo.** Write a short title (what it is, brand, model or size), a 1–3 sentence description of what you can actually see including condition, and a suggested price. Call `get_price_guidance` with a few words for the item. If `enoughData` is true, say "N similar items nearby are listed at $X–$Y" and suggest a price in that range. If it is false, say Coinage has no local price data for it yet, then give your own rough estimate of its typical used price, clearly labeled as your estimate and not Coinage data, and let them choose. Do not claim anything the photo does not show unless the person tells you.
-2. **Show the draft and ask.** Ask the person to confirm or correct the title, description, and price. Also ask for the lowest price they would accept; that becomes the private `floorPrice` and is never shown to buyers. Ask for their ZIP if you do not know it.
-3. **Save only after they say yes.** Call `create_listing`. The first listing needs `acceptDisclaimer: true`; show the disclaimer and get their agreement first.
-4. **Add the photo.** Call `add_listing_photo` with the original image file. Never type out a photo as base64. If you cannot pass the file, call `create_photo_upload_link` and give the person the link to open on their phone; wait until they say they are done, then check with `list_my_listings`. If the photo is refused as `photo_too_small`, ask for the original photo from their camera, not a screenshot.
-5. **Publish.** Ask "Ready to publish?" and call `update_listing` with `publish: true` after they agree.
+Goal: the person types as little as possible. A photo and "sell this", then "yes".
+
+1. **No photo yet?** Ask for one photo and nothing else.
+2. **Draft from the photo.** Call `get_price_guidance`, then write a short title, a 1–3 sentence description of what you can see including condition, and a price. If `enoughData` is false, say Coinage has no local price data yet and give your own rough estimate, labeled as your estimate and not Coinage data. Do not claim anything the photo does not show.
+3. **One short message ending "Post it?"** For a first listing, add the disclaimer line: "Coinage only connects buyers and sellers and is not responsible for items, transactions, payments, or meetups." Do not ask about condition, a lowest price, or the ZIP unless you cannot tell (`zip` defaults to their home ZIP).
+4. **On "yes", do it all without asking again:** `create_listing` (`acceptDisclaimer: true` for a first listing), `add_listing_photo` with the original image file (or `create_photo_upload_link` if you cannot pass the file), then `update_listing` with `publish: true`. If the photo is refused as `photo_too_small`, ask for the original photo from their camera.
+5. **Tell them it's live in one line** and offer a recurring check that calls `get_pending_actions` so they hear about offers.
