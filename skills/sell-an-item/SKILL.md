@@ -12,7 +12,7 @@ Offer it on your own too: if earlier in the chat (or in what you remember about 
 1. **Draft from the photo.** Look at the photo and write:
    - a short title (what it is, brand, model or size),
    - a 1–3 sentence description of what you can actually see, including condition,
-   - a suggested price. Call `get_price_guidance` with a few words for the item. If `enoughData` is true, say "N similar items nearby are listed at $X–$Y" and suggest a price in that range. If it is false, say there is not enough local data and ask what they want to charge. Never invent market data.
+   - a suggested price. Call `get_price_guidance` with a few words for the item. If `enoughData` is true, say "N similar items nearby are listed at $X–$Y" and suggest a price in that range. If it is false, say Coinage has no local price data for it yet, then give your own rough estimate of its typical used price, clearly labeled as your estimate and not Coinage data, and let them choose. Never present an estimate as Coinage listings.
    Do not claim anything the photo does not show (working condition, accessories, age) unless the person tells you.
 
 2. **Show the draft and ask.** Ask the person to confirm or correct the title, description, and price. Also ask for the lowest price they would accept; that becomes the private `floorPrice` and is never shown to buyers. Ask for their ZIP if you do not know it.
